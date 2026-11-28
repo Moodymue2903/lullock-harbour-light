@@ -1,0 +1,145 @@
+/* Harbour Light — low-contrast cream-on-dusk palette, calm by design. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; height: 100%; background: #1d2340; }
+body {
+  font-family: Georgia, 'Times New Roman', serif;
+  color: #f7ead2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#stage {
+  position: relative;
+  width: min(100vw, 177.78vh);
+  height: min(100vh, 56.25vw);
+  overflow: hidden;
+  background: #2c2a55;
+}
+#scene { display: block; width: 100%; height: 100%; }
+.hidden { display: none !important; }
+
+#title-block {
+  position: absolute;
+  left: 50%;
+  top: 5.5%;
+  transform: translateX(-50%);
+  width: 86%;
+  text-align: center;
+  pointer-events: none;
+  text-shadow: 0 1px 10px rgba(20, 16, 40, 0.55), 0 0 2px rgba(20, 16, 40, 0.4);
+}
+#title-block h1 {
+  margin: 0 0 0.35em;
+  font-size: clamp(20px, 3.4vw, 44px);
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: #fbf3df;
+}
+#title-block .subtitle {
+  margin: 0 auto;
+  max-width: 62ch;
+  font-size: clamp(13px, 1.55vw, 21px);
+  line-height: 1.45;
+  color: #f3e3c2;
+}
+#title-block .meta {
+  margin: 0.6em 0 0;
+  font-family: Verdana, Geneva, sans-serif;
+  font-size: clamp(11px, 1.15vw, 15px);
+  letter-spacing: 0.22em;
+  color: #e8d5ae;
+}
+
+#caption {
+  position: absolute;
+  left: 50%;
+  top: 5.5%;
+  transform: translateX(-50%);
+  width: 86%;
+  margin: 0;
+  text-align: center;
+  font-size: clamp(15px, 1.9vw, 26px);
+  color: #fbf3df;
+  text-shadow: 0 1px 10px rgba(20, 16, 40, 0.6), 0 0 2px rgba(20, 16, 40, 0.45);
+  pointer-events: none;
+}
+#breath-caption {
+  position: absolute;
+  left: 50%;
+  top: 68%;
+  transform: translateX(-50%);
+  margin: 0;
+  font-size: clamp(20px, 3vw, 40px);
+  letter-spacing: 0.12em;
+  color: #fbf3df;
+  text-shadow: 0 1px 12px rgba(20, 16, 40, 0.65);
+  pointer-events: none;
+}
+#breath-count {
+  position: absolute;
+  left: 50%;
+  top: 76.5%;
+  transform: translateX(-50%);
+  margin: 0;
+  font-family: Verdana, Geneva, sans-serif;
+  font-size: clamp(11px, 1.2vw, 16px);
+  letter-spacing: 0.25em;
+  color: #e8d5ae;
+  text-shadow: 0 1px 8px rgba(20, 16, 40, 0.6);
+  pointer-events: none;
+}
+#closing-line {
+  position: absolute;
+  left: 50%;
+  top: 44%;
+  transform: translateX(-50%);
+  width: 86%;
+  margin: 0;
+  text-align: center;
+  font-size: clamp(19px, 2.6vw, 36px);
+  color: #fbf3df;
+  text-shadow: 0 1px 12px rgba(20, 16, 40, 0.65);
+  pointer-events: none;
+}
+#close-hint {
+  position: absolute;
+  left: 50%;
+  top: 54%;
+  transform: translateX(-50%);
+  margin: 0;
+  font-family: Verdana, Geneva, sans-serif;
+  font-size: clamp(11px, 1.2vw, 16px);
+  letter-spacing: 0.2em;
+  color: #e8d5ae;
+  text-shadow: 0 1px 8px rgba(20, 16, 40, 0.6);
+  pointer-events: none;
+}
+#rest-now {
+  position: absolute;
+  right: 2.5%;
+  bottom: 4%;
+  padding: 0.55em 1.1em;
+  font-family: Verdana, Geneva, sans-serif;
+  font-size: clamp(11px, 1.2vw, 15px);
+  letter-spacing: 0.18em;
+  color: #f3e3c2;
+  background: rgba(30, 26, 58, 0.45);
+  border: 1px solid rgba(243, 227, 194, 0.55);
+  border-radius: 999px;
+  cursor: pointer;
+}
+#rest-now:hover { background: rgba(30, 26, 58, 0.7); }
+#hint {
+  position: absolute;
+  left: 50%;
+  bottom: 2.2%;
+  transform: translateX(-50%);
+  margin: 0;
+  font-family: Verdana, Geneva, sans-serif;
+  font-size: clamp(10px, 1.05vw, 14px);
+  letter-spacing: 0.14em;
+  color: rgba(243, 227, 194, 0.75);
+  text-shadow: 0 1px 6px rgba(20, 16, 40, 0.6);
+  pointer-events: none;
+  white-space: nowrap;
+}

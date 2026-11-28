@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lullock — Harbour Light</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="scene" width="1280" height="720"></canvas>
+  <div id="title-block">
+    <h1>LULLOCK &mdash; Harbour Light</h1>
+    <p class="subtitle">Turn the lamp. Rest the beam on each buoy &mdash; the harbour dims, the sound quiets, then breathe.</p>
+    <p class="meta">7 buoys &middot; no score &middot; no timer</p>
+  </div>
+  <p id="caption" class="hidden"></p>
+  <p id="breath-caption" class="hidden"></p>
+  <p id="breath-count" class="hidden"></p>
+  <p id="closing-line" class="hidden">the harbour is quiet &mdash; good night</p>
+  <p id="close-hint" class="hidden">click anywhere to close</p>
+  <button id="rest-now" class="hidden" type="button">rest now</button>
+  <p id="hint">drag around the lamp &middot; arrow keys &middot; or click a buoy</p>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
